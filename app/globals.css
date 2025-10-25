@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 230 20% 8%;
+  --surface: 230 15% 15%;
+  --accent: 170 75% 50%;
+  --primary: 255 80% 65%;
+}
+
+body {
+  background-color: hsl(var(--bg));
+  color: white;
+}
